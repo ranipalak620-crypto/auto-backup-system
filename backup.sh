@@ -1,4 +1,4 @@
-2#!/bin/bash
+#!/bin/bash
 DATE=$(date +%Y-%m-%d)
 mkdir -p backup/$DATE
 mkdir -p important
